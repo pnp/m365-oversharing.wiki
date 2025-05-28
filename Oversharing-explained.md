@@ -25,4 +25,11 @@ In some cases the "Everyone except external users" (abbreviated EEEU) claim has 
 
 To discover which sites have been shared with EEEU you will need to enumerate all assigned permissions in the SharePoint site. This can be directly assigned to the claim or through a SharePoint group. This makes discovery a time consuming operation, especially for large tenants with 100,000+ sites.
 
+The EEEU claim can also be used to share objects deeper in the SharePoint object hierarchy, i.e. library, folder, or file. The further down this happens the more contained the oversharing become. A single file will be just that files. But as you higher up in the hierarchy (folder/library) the permissions will apply to multiple files at the time of sharing and any file that is added to the shared location in the future.
 
+The deeper you go to in the SharePoint hierarchy to search for EEEU the longer it will take for the scan to complete and it could also lead to diminishing returns as the scope gets narrower. The biggest oversharing issues are typically at the site or library level.
+
+## Org-wide sharing links (aka CompanyLink or "People in your organization")
+> The scripts supports discovery of org-wide sharing links.
+
+OneDrive and SharePoint allows users to share single files and folders, either with specific users or with "People in your organization", without adding people to the site. This makes it very convenient to share files and folders, but it can also lead to oversharing. When choosing an org-wide sharing link anyone with an account in the tenant (not guest) can access the file or folder.
