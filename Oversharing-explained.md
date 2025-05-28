@@ -10,7 +10,7 @@ On this page you can learn about the common oversharing scenarios across collabo
 
 Microsoft Teams is heavily used by most organizations that have deployed Microsoft 365. Because of it's popularity it's also the workload where we typically find lots of issues around oversharing. The most common and easily discoverable issue is when an owner has set the Team's privacy to **public**.
 
-![Privacy setting in Microsoft Teams showing the value Public - Anyone in your organization can join](https://github.com/pnp/m365-oversharing/assets/microsoft-teams-privacy-public.png)
+![Privacy setting in Microsoft Teams showing the value Public - Anyone in your organization can join](https://github.com/pnp/m365-oversharing/blob/main/assets/microsoft-teams-privacy-public.png)
 
 This will add the "Everyone except external users" claim to the members group of the connected SharePoint site, making it being editable by anyone with a member account in the tenant (not guest). Any files that are added to the Team will be stored in the SharePoint site and accessible at large.
 
@@ -36,4 +36,15 @@ The deeper you go to in the SharePoint hierarchy to search for EEEU the longer i
 ## Org-wide sharing links (aka CompanyLink or "People in your organization")
 > The scripts supports discovery of org-wide sharing links.
 
-OneDrive and SharePoint allows users to share single files and folders, either with specific users or with "People in your organization", without adding people to the site. This makes it very convenient to share files and folders, but it can also lead to oversharing. When choosing an org-wide sharing link anyone with an account in the tenant (not guest) can access the file or folder.
+OneDrive and SharePoint allows users to share single files and folders, either with specific users or with "People in your organization", without adding people to the site. This makes it very convenient to share files and folders, but it can also lead to oversharing. When choosing an org-wide sharing link anyone with an account in the tenant (not guest) can access the file or folder. The access isn't granted to everyone immediately though. It's granted when user uses the org-wide sharing link for the first time. In the short term this could mean that few people have access through the org-wide link. But the more the link is circulated the risk of oversharing increases.
+
+# Microsoft 365 Groups
+## Public Groups
+> The scripts support discovery of public M365 Groups.
+
+Before Microsoft Teams was introduced Microsoft 365 Groups provided collaboration that combines conversation and file management. Nowadays Microsoft Teams have far outgrown M365 Groups but there are still tenant that used this collaboration workload at scale historically. The principles of oversharing are the same as for Microsoft Teams. When a group's privacy setting is public, the content in the connected SharePoint site will be available anyone with an account in the tenant.
+
+## Ownerless Groups
+> The scripts support discovery of ownerless M365 Groups.
+
+Same principles as for Microsoft Teams. Read the section above.
