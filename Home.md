@@ -7,10 +7,10 @@ This repo contains PowerShell scripts and HMTL report templates that can be used
 Before running the scripts and analysis the data it's worth reading through the [Oversharing explained section](https://github.com/pnp/m365-oversharing/wiki/Oversharing-explained).
 
 ## What will you get after running the script
-* Number of Teams that are public
-* Number of Teams that are ownerless
-* Number of M365 Groups (non-Teams) that are public
-* Number of M365 Groups (non-Teams) that are ownerless
+* Number of public Teams 
+* Number of ownerless Teams
+* Number of public M365 Groups
+* Number of ownerless M365 Groups
 * Total number Teams and M365 Groups
 * Detailed inventory of Microsoft Teams and M365 Groups
 
